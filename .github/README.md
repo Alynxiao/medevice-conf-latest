@@ -14,15 +14,25 @@
 
 ## 让 AI 帮你下载
 
-把下面这个地址发给 AI（HTML 文件的直链，整段复制即可）：
+复制下面这整段，发给你的 AI（不用改任何字）：
 
-`https://raw.githubusercontent.com/Alynxiao/medevice-conf-latest/main/%E5%8C%BB%E7%96%97%E5%99%A8%E6%A2%B0%E4%BC%9A%E8%AE%AE%E4%B8%80%E8%A7%88%E8%A1%A8_20261130.html`
+```
+请帮我把这个链接里的会议安排 HTML 文件下载到我的电脑，保存成一个 HTML 文件，并告诉我文件存在哪里：
+https://raw.githubusercontent.com/Alynxiao/medevice-conf-latest/main/%E5%8C%BB%E7%96%97%E5%99%A8%E6%A2%B0%E4%BC%9A%E8%AE%AE%E4%B8%80%E8%A7%88%E8%A1%A8_20261130.html
+```
 
-再对它说：
+文件存好后，用浏览器打开就能看，断网也能搜索和查看。
 
-请从这个 GitHub 仓库把《医疗器械会议一览表》的 HTML 文件下载到我的电脑。
+## 让 AI 直接读
 
-AI 会去仓库里取原始文件并保存好。之后您还能接着让它读这份文件，按月份、类别或城市整理会议。
+不想下载，只想让 AI 帮忙整理。复制下面这整段，发给你的 AI：
+
+```
+请读取这个链接里的会议清单，把所有会议整理成表格，列出时间、类别、会议名称、持续天数、地点，并按月份分组。整理结果请以会议原文和主办方发布为准：
+https://raw.githubusercontent.com/Alynxiao/medevice-conf-latest/main/%E5%8C%BB%E7%96%97%E5%99%A8%E6%A2%B0%E4%BC%9A%E8%AE%AE%E4%B8%80%E8%A7%88%E8%A1%A8_20261130.html
+```
+
+需要能联网的 AI 才能读到这个链接。
 
 ## 说明
 
