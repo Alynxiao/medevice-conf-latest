@@ -17,8 +17,8 @@
 复制下面这整段，发给你的 AI（不用改任何字）：
 
 ```
-请帮我把这个链接里的会议安排 HTML 文件下载到我的电脑，保存成一个 HTML 文件，并告诉我文件存在哪里：
-https://raw.githubusercontent.com/Alynxiao/medevice-conf-latest/main/%E5%8C%BB%E7%96%97%E5%99%A8%E6%A2%B0%E4%BC%9A%E8%AE%AE%E4%B8%80%E8%A7%88%E8%A1%A8_20261130.html
+请打开这个 GitHub 仓库，找到里面名为「医疗器械会议一览表_20261130.html」的文件，把它下载到我的电脑，保存成一个 HTML 文件，并告诉我文件存在哪里：
+https://github.com/Alynxiao/medevice-conf-latest
 ```
 
 文件存好后，用浏览器打开就能看，断网也能搜索和查看。
@@ -28,8 +28,8 @@ https://raw.githubusercontent.com/Alynxiao/medevice-conf-latest/main/%E5%8C%BB%E
 不想下载，只想让 AI 帮忙整理。复制下面这整段，发给你的 AI：
 
 ```
-请读取这个链接里的会议清单，把所有会议整理成表格，列出时间、类别、会议名称、持续天数、地点，并按月份分组。整理结果请以会议原文和主办方发布为准：
-https://raw.githubusercontent.com/Alynxiao/medevice-conf-latest/main/%E5%8C%BB%E7%96%97%E5%99%A8%E6%A2%B0%E4%BC%9A%E8%AE%AE%E4%B8%80%E8%A7%88%E8%A1%A8_20261130.html
+请打开这个 GitHub 仓库，找到里面名为「医疗器械会议一览表_20261130.html」的文件，读取里面的会议清单，把所有会议整理成表格，列出时间、类别、会议名称、持续天数、地点，并按月份分组。整理结果请以会议原文和主办方发布为准：
+https://github.com/Alynxiao/medevice-conf-latest
 ```
 
 需要能联网的 AI 才能读到这个链接。
