@@ -12,4 +12,5 @@
 
 清单由公众号 **医械研发** 维护。如需更正信息或补充会议，请在公众号后台留言。
 
-<img src="%E5%85%AC%E4%BC%97%E5%8F%B7%E4%BA%8C%E7%BB%B4%E7%A0%81_%E5%8C%BB%E6%A2%B0%E7%A0%94%E5%8F%91.jpg" width="160" height="160" alt="公众号：医械研发 二维码">
+<p align="center"><img src="%E5%85%AC%E4%BC%97%E5%8F%B7%E4%BA%8C%E7%BB%B4%E7%A0%81_%E5%8C%BB%E6%A2%B0%E7%A0%94%E5%8F%91.jpg" width="160" height="160" alt="公众号：医械研发 二维码"></p>
+<p align="center">#公众号：医械研发</p>
