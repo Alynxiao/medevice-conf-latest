@@ -14,7 +14,11 @@
 
 ## 让 AI 帮你下载
 
-把本页地址发给 AI，再对它说：
+把下面这个地址发给 AI（HTML 文件的直链，整段复制即可）：
+
+`https://raw.githubusercontent.com/Alynxiao/medevice-conf-latest/main/%E5%8C%BB%E7%96%97%E5%99%A8%E6%A2%B0%E4%BC%9A%E8%AE%AE%E4%B8%80%E8%A7%88%E8%A1%A8_20261130.html`
+
+再对它说：
 
 请从这个 GitHub 仓库把《医疗器械会议一览表》的 HTML 文件下载到我的电脑。
 
