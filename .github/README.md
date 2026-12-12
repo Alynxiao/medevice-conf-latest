@@ -16,9 +16,7 @@
 
 复制下面这整段，发给你的 AI（不用改任何字）：
 
-```
-请打开https://github.com/Alynxiao/medevice-conf-latest，找到里面那个《医疗器械会议一览表》文件，把它下载到我的电脑，并告诉我文件存在哪里
-```
+> 请打开https://github.com/Alynxiao/medevice-conf-latest，找到里面那个《医疗器械会议一览表》文件，把它下载到我的电脑，并告诉我文件存在哪里
 
 文件存好后，用浏览器打开就能看，断网也能搜索和查看。
 
@@ -26,9 +24,7 @@
 
 不想下载，只想让 AI 帮忙整理。复制下面这整段，发给你的 AI：
 
-```
-请打开https://github.com/Alynxiao/medevice-conf-latest，找到里面那个《医疗器械会议一览表》文件，读取里面的会议清单
-```
+> 请打开https://github.com/Alynxiao/medevice-conf-latest，找到里面那个《医疗器械会议一览表》文件，读取里面的会议清单
 
 需要能联网的 AI 才能读到这个链接。
 
